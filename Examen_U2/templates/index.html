@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<title>Panel de Control</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="top">
+<h2>Sistema de Control de Motor</h2>
+<a href="/logout" class="logout">Cerrar sesión</a>
+</div>
+
+<div class="grid">
+
+<!-- DISTANCIA -->
+<div class="sensor">
+
+<h3>Distancia (Sensor Ultrasónico)</h3>
+
+
+<div class="valor" id="humedad_valor">0 cm</div>
+
+<div class="extra" id="estado_valor">Estado: ---</div>
+<div class="extra" id="pwm_valor">PWM: ---</div>
+
+<div class="led-panel">
+<div class="led verde" id="hum_verde"></div>
+<div class="led amarillo" id="hum_amarillo"></div>
+<div class="led rojo" id="hum_rojo"></div>
+</div>
+
+<canvas id="graficaH"></canvas>
+
+</div>
+
+<!-- MOTOR -->
+<div class="sensor">
+
+<h3>Comportamiento del Motor</h3>
+
+<div class="valor">Control PWM</div>
+
+<div class="extra">Respuesta del sistema en tiempo real</div>
+
+<div class="led-panel">
+<div class="led verde" id="motor_alto"></div>
+<div class="led amarillo" id="motor_medio"></div>
+<div class="led rojo" id="motor_bajo"></div>
+</div>
+
+<canvas id="graficaP"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- JS -->
+<script src="/static/js/app.js"></script>
+
+</body>
+</html>
